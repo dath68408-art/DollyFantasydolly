@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+SHOP DOLLY
+</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body class="home-page">
+<iframe
+class="background-youtube"
+src="https://www.youtube.com/embed/npmlk30wftE?autoplay=1&mute=1&controls=0&loop=1&playlist=npmlk30wftE"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<!-- MENU CHUNG -->
+
+
+<header class="header">
+
+
+<div class="logo-box">
+
+
+<img src="logo.png" class="logo">
+
+
+<h1>
+SHOP DOLLY
+</h1>
+
+
+</div>
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+Trang chủ
+</a>
+
+
+<a href="#ao">
+Áo
+</a>
+
+
+<a href="#quan">
+Quần
+</a>
+
+
+<a href="#non">
+Nón
+</a>
+
+
+<a href="#giay">
+Giày
+</a>
+
+
+
+<a href="giohang.html">
+🛒 Giỏ hàng
+</a>
+
+<a href="#videoYT" class="menu-video">
+▶ Video
+</a>
+
+
+</nav>
+
+
+
+
+
+<div class="account-menu">
+
+
+<a href="dangnhap.html">
+
+<button>
+Đăng nhập
+</button>
+
+</a>
+
+
+
+<a href="dangky.html">
+
+<button>
+Đăng ký
+</button>
+
+</a>
+
+
+
+</div>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- VIDEO BACKGROUND CÓ THỂ THAY -->
+
+
+
+
+<h1>
+SHOP DOLLY
+</h1>
+
+
+<p>
+Thời trang hiện đại - Phong cách riêng của bạn
+</p>
+
+
+
+<button onclick="xemSanPham()">
+
+Mua ngay
+
+</button>
+
+
+</div>
+
+
+</section>
+<!-- VIDEO YOUTUBE -->
+
+<section id="videoYT" class="youtube-section">
+
+<h2 class="yt-title">
+VIDEO SHOP DOLLY
+</h2>
+
+<div class="youtube-box">
+
+<iframe
+width="100%"
+height="600"
+src="https://www.youtube.com/embed/40itObVqNM4?rel=0"
+title="YouTube video"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- THÔNG TIN KHÁCH HÀNG -->
+
+
+<section class="customer">
+
+
+<h2>
+Thông tin khách hàng
+</h2>
+
+
+<div id="customerInfo">
+
+
+<p>
+Vui lòng đăng nhập để xem thông tin
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- TÌM KIẾM -->
+
+
+<section class="search">
+
+
+<input 
+type="text"
+id="search"
+placeholder="Tìm kiếm áo, quần, nón, giày...">
+
+
+
+<button onclick="timKiem()">
+
+Tìm kiếm
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- SẢN PHẨM NGẪU NHIÊN -->
+
+
+<section class="products">
+
+
+<h2>
+Sản phẩm nổi bật
+</h2>
+
+
+
+<div id="productList"
+class="product-grid">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- DANH MỤC ÁO -->
+
+
+<section id="ao">
+
+
+<h2>
+Áo
+</h2>
+
+
+<div class="product-grid">
+
+
+<div class="product-card">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMQFx7qIi8YkIZkPg54KW5PXdZzflLVA_rhutu6b4Yg&s=10">
+
+
+<h3>
+Áo creeper minecraft
+</h3>
+
+
+<p>
+250.000 VNĐ
+</p>
+
+
+<button onclick="themGioHang('Áo creeper minecraft',250000)">
+Thêm giỏ hàng
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- QUẦN -->
+
+
+<section id="quan">
+
+
+<h2>
+Quần
+</h2>
+
+
+<div class="product-grid">
+
+
+<div class="product-card">
+
+
+<img src="images/quan/quan1.jpg">
+
+
+<h3>
+Quần Dolly Style
+</h3>
+
+
+<p>
+350.000 VNĐ
+</p>
+
+
+<button onclick="themGioHang('Quần Dolly Style',350000)">
+Thêm giỏ hàng
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- NÓN -->
+
+
+<section id="non">
+
+
+<h2>
+Nón
+</h2>
+
+
+
+<div class="product-grid">
+
+
+<div class="product-card">
+
+
+<img src="images/non/non1.jpg">
+
+
+<h3>
+Nón Dolly
+</h3>
+
+
+<p>
+150.000 VNĐ
+</p>
+
+
+<button onclick="themGioHang('Nón Dolly',150000)">
+Thêm giỏ hàng
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- GIÀY -->
+
+
+<section id="giay">
+
+
+<h2>
+Giày
+</h2>
+
+
+
+<div class="product-grid">
+
+
+<div class="product-card">
+
+
+<img src="images/giay/giay1.jpg">
+
+
+<h3>
+Giày Dolly Premium
+</h3>
+
+
+<p>
+550.000 VNĐ
+</p>
+
+
+<button onclick="themGioHang('Giày Dolly Premium',550000)">
+Thêm giỏ hàng
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ADMIN -->
+
+
+<footer>
+
+
+<h3>
+SHOP DOLLY ADMIN
+</h3>
+
+
+<p>
+Admin: Đạt Max
+</p>
+
+
+<p>
+SĐT: 094206****
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

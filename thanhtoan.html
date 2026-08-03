@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Thanh toán SHOP DOLLY
+</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header class="header">
+
+
+<div class="logo-box">
+
+
+<img src="logo.png" class="logo">
+
+
+<h1>
+SHOP DOLLY
+</h1>
+
+
+</div>
+
+
+
+<nav>
+
+
+<a href="index.html">
+Trang chủ
+</a>
+
+
+<a href="giohang.html">
+Giỏ hàng
+</a>
+
+
+<a href="donhang.html">
+Đơn hàng
+</a>
+
+
+</nav>
+
+
+
+</header>
+
+
+
+
+
+
+
+<section class="checkout">
+
+
+
+<h2>
+THANH TOÁN ĐƠN HÀNG
+</h2>
+
+
+
+
+<h3>
+Thông tin khách hàng
+</h3>
+
+
+
+<input id="hoten"
+placeholder="Họ tên">
+
+
+
+<input id="sdt"
+placeholder="Số điện thoại">
+
+
+
+<input id="diachi"
+placeholder="Địa chỉ giao hàng">
+
+
+
+
+
+<h3>
+Sản phẩm
+</h3>
+
+
+<div id="sanphamMua">
+
+</div>
+
+
+
+
+
+<h3>
+Phương thức thanh toán
+</h3>
+
+
+
+<select id="payment"
+onchange="chonThanhToan()">
+
+
+
+<option value="COD">
+
+COD - Thanh toán khi nhận hàng
+
+</option>
+
+
+
+<option value="ATM">
+
+ATM - Chuyển khoản
+
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<div id="qrBox"
+style="display:none;">
+
+
+<h3>
+Quét QR thanh toán
+</h3>
+
+
+
+<img src="images/qr.png"
+width="250">
+
+
+
+<p>
+Ngân hàng SHOP DOLLY
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<h2 id="tongTien">
+
+Tổng tiền: 0 VNĐ
+
+</h2>
+
+
+
+
+
+
+
+<button onclick="xacNhanDon()">
+
+Xác nhận đặt hàng
+
+</button>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<script src="thanhtoan.js"></script>
+
+
+
+</body>
+
+</html>

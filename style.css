@@ -1,0 +1,1130 @@
+/* =================================
+        SHOP DOLLY CSS
+================================= */
+
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+body{
+
+background:
+
+linear-gradient(
+rgba(0,0,0,0.45),
+rgba(0,0,0,0.45)
+),
+
+url("images/background.jpg");
+
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+a{
+
+text-decoration:none;
+
+color:white;
+
+}
+
+
+
+
+
+/* ===============================
+          HEADER MENU
+================================ */
+
+
+.header{
+
+
+height:90px;
+
+width:100%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:10px 40px;
+
+
+background:rgba(0,0,0,0.8);
+
+
+color:white;
+
+
+position:sticky;
+
+top:0;
+
+z-index:999;
+
+
+
+}
+
+
+
+
+
+.logo-box{
+
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+
+}
+
+
+
+
+
+.logo{
+
+
+width:70px;
+
+height:70px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+
+animation:
+
+rgbLight 3s linear infinite;
+
+
+}
+
+
+
+
+
+/* LOGO RGB 7 MÀU */
+
+
+@keyframes rgbLight{
+
+
+0%{
+
+box-shadow:
+0 0 10px red;
+
+}
+
+
+
+15%{
+
+box-shadow:
+0 0 20px orange;
+
+}
+
+
+
+30%{
+
+box-shadow:
+0 0 25px yellow;
+
+}
+
+
+
+45%{
+
+box-shadow:
+0 0 30px green;
+
+}
+
+
+
+60%{
+
+box-shadow:
+0 0 30px cyan;
+
+}
+
+
+
+75%{
+
+box-shadow:
+0 0 30px blue;
+
+}
+
+
+
+100%{
+
+box-shadow:
+0 0 20px violet;
+
+}
+
+
+}
+
+
+
+
+
+
+
+nav{
+
+
+display:flex;
+
+gap:20px;
+
+
+}
+
+
+
+nav a{
+
+
+font-size:17px;
+
+transition:.3s;
+
+
+}
+
+
+
+nav a:hover{
+
+
+color:gold;
+
+
+}
+
+
+
+
+
+button{
+
+
+padding:10px 18px;
+
+border:none;
+
+border-radius:15px;
+
+background:#ff4757;
+
+color:white;
+
+cursor:pointer;
+
+
+transition:.3s;
+
+
+}
+
+
+
+
+
+button:hover{
+
+
+transform:scale(1.08);
+
+background:#e84118;
+
+
+}
+
+
+
+
+
+
+
+/* ===============================
+          BANNER VIDEO
+================================ */
+
+
+.banner{
+
+
+height:500px;
+
+position:relative;
+
+overflow:hidden;
+
+
+}
+
+
+
+
+.banner video{
+
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+
+}
+
+
+
+.banner-text{
+
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+
+text-align:center;
+
+color:white;
+
+
+}
+
+
+
+
+.banner-text h1{
+
+
+font-size:60px;
+
+text-shadow:0 0 20px black;
+
+
+}
+
+
+
+.banner-text p{
+
+
+font-size:25px;
+
+margin:20px;
+
+
+}
+
+
+
+
+
+
+/* ===============================
+       CÁC KHỐI CHUNG
+================================ */
+
+
+.customer,
+
+.search,
+
+.products,
+
+#ao,
+
+#quan,
+
+#non,
+
+#giay,
+
+.cart,
+
+.checkout,
+
+.orders,
+
+
+.form-box{
+
+
+width:90%;
+
+margin:40px auto;
+
+background:rgba(255,255,255,.92);
+
+padding:30px;
+
+border-radius:25px;
+
+
+}
+
+
+
+
+
+
+
+h2{
+
+
+text-align:center;
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ===============================
+          SEARCH
+================================ */
+
+
+.search{
+
+
+display:flex;
+
+gap:10px;
+
+
+}
+
+
+
+.search input{
+
+
+flex:1;
+
+padding:15px;
+
+border-radius:15px;
+
+border:1px solid #ccc;
+
+
+}
+
+
+
+
+
+
+
+
+/* ===============================
+          SẢN PHẨM
+================================ */
+
+
+.product-grid{
+
+
+display:grid;
+
+grid-template-columns:
+
+repeat(4,1fr);
+
+
+gap:25px;
+
+
+}
+
+
+
+
+
+.product-card{
+
+
+background:white;
+
+padding:20px;
+
+border-radius:20px;
+
+text-align:center;
+
+
+box-shadow:
+
+0 0 15px #999;
+
+
+transition:.3s;
+
+
+}
+
+
+
+
+.product-card:hover{
+
+
+transform:
+
+translateY(-10px);
+
+
+}
+
+
+
+
+
+.product-card img{
+
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+
+}
+
+
+
+
+
+.product-card p{
+
+
+color:red;
+
+font-weight:bold;
+
+font-size:18px;
+
+
+}
+
+
+
+
+
+
+
+/* ===============================
+       FORM ĐĂNG NHẬP ĐĂNG KÝ
+================================ */
+
+
+.form-box{
+
+
+width:400px;
+
+text-align:center;
+
+
+}
+
+
+
+
+.form-box img{
+
+
+width:100px;
+
+height:100px;
+
+border-radius:50%;
+
+animation:rgbLight 3s infinite;
+
+
+}
+
+
+
+
+.form-box input{
+
+
+width:100%;
+
+padding:14px;
+
+margin:10px 0;
+
+border-radius:10px;
+
+border:1px solid #aaa;
+
+
+}
+
+
+
+
+
+
+
+/* ===============================
+          GIỎ HÀNG
+================================ */
+
+
+table{
+
+
+width:100%;
+
+background:white;
+
+border-collapse:collapse;
+
+
+}
+
+
+
+th,td{
+
+
+padding:15px;
+
+text-align:center;
+
+border-bottom:1px solid #ddd;
+
+
+}
+
+
+
+
+
+
+/* ===============================
+          THANH TOÁN
+================================ */
+
+
+.checkout input,
+
+.checkout textarea,
+
+.checkout select{
+
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0;
+
+border-radius:10px;
+
+
+}
+
+
+
+
+
+
+/* ===============================
+          FOOTER
+================================ */
+
+
+footer{
+
+
+background:#111;
+
+color:white;
+
+text-align:center;
+
+padding:40px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ===============================
+          MOBILE
+================================ */
+
+
+@media(max-width:900px){
+
+
+
+.header{
+
+
+flex-direction:column;
+
+height:auto;
+
+gap:15px;
+
+
+}
+
+
+
+nav{
+
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+
+}
+
+
+
+
+.product-grid{
+
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+
+.product-grid{
+
+
+grid-template-columns:
+
+1fr;
+
+
+}
+
+
+
+.banner-text h1{
+
+
+font-size:40px;
+
+
+}
+
+
+
+.form-box{
+
+
+width:90%;
+
+
+}
+
+
+}
+/* ==========================
+   BACKGROUND VIDEO YOUTUBE
+========================== */
+
+/* VIDEO YOUTUBE FULL MÀN HÌNH */
+
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    z-index:-1;
+    background:black;
+}
+
+
+#bg-video iframe{
+    position:absolute;
+    top:50%;
+    left:50%;
+
+    width:100vw;
+    height:56.25vw;
+
+    min-height:100vh;
+    min-width:177.77vh;
+
+    transform:translate(-50%,-50%);
+
+    pointer-events:none;
+}
+
+
+/* Form nằm trên video */
+
+.form-box{
+    position:relative;
+    z-index:2;
+}
+/* MENU VIDEO */
+
+.menu-video{
+
+color:#fff;
+
+font-weight:bold;
+
+text-decoration:none;
+
+animation: rgbMenu 2s linear infinite;
+
+text-shadow:
+0 0 8px red,
+0 0 15px blue,
+0 0 25px purple;
+
+transition:.3s;
+
+}
+
+.menu-video:hover{
+
+transform:scale(1.08);
+
+}
+
+@keyframes rgbMenu{
+
+0%{
+
+color:#ff0000;
+
+text-shadow:
+0 0 8px red,
+0 0 18px red;
+
+}
+
+25%{
+
+color:#ffea00;
+
+text-shadow:
+0 0 8px yellow,
+0 0 18px yellow;
+
+}
+
+50%{
+
+color:#00ff66;
+
+text-shadow:
+0 0 8px lime,
+0 0 18px lime;
+
+}
+
+75%{
+
+color:#00ccff;
+
+text-shadow:
+0 0 8px cyan,
+0 0 18px cyan;
+
+}
+
+100%{
+
+color:#ff00ff;
+
+text-shadow:
+0 0 8px magenta,
+0 0 18px magenta;
+
+}
+
+}
+
+/* KHUNG VIDEO */
+
+.youtube-section{
+
+padding:70px 30px;
+
+text-align:center;
+
+}
+
+.youtube-box{
+
+width:90%;
+
+max-width:1200px;
+
+margin:auto;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:
+0 0 25px red,
+0 0 40px blue,
+0 0 55px purple;
+
+animation: rgbBorder 4s linear infinite;
+
+}
+
+.yt-title{
+
+font-size:40px;
+
+font-weight:bold;
+
+animation: rgbTitle 2s linear infinite;
+
+}
+
+@keyframes rgbTitle{
+
+0%{
+
+color:#ff0000;
+
+}
+
+25%{
+
+color:#ffee00;
+
+}
+
+50%{
+
+color:#00ff66;
+
+}
+
+75%{
+
+color:#00bfff;
+
+}
+
+100%{
+
+color:#ff00ff;
+
+}
+
+}
+
+@keyframes rgbBorder{
+
+0%{
+
+box-shadow:
+0 0 20px red,
+0 0 40px red;
+
+}
+
+25%{
+
+box-shadow:
+0 0 20px yellow,
+0 0 40px yellow;
+
+}
+
+50%{
+
+box-shadow:
+0 0 20px lime,
+0 0 40px lime;
+
+}
+
+75%{
+
+box-shadow:
+0 0 20px cyan,
+0 0 40px cyan;
+
+}
+
+100%{
+
+box-shadow:
+0 0 20px magenta,
+0 0 40px magenta;
+
+}
+
+}
+/* BACKGROUND TOÀN WEBSITE */
+/* VIDEO NỀN TOÀN TRANG CHỦ */
+
+.home-page{
+
+position:relative;
+
+}
+
+
+/* iframe youtube */
+
+/* VIDEO YOUTUBE NỀN CHỈ TRANG CHỦ */
+
+.home-page{
+
+margin:0;
+
+}
+
+
+/* video full màn hình */
+
+.background-youtube{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100vw;
+
+height:100vh;
+
+border:0;
+
+z-index:-10;
+
+pointer-events:none;
+
+}
+
+
+/* toàn bộ nội dung nằm trên video */
+
+.home-page .header,
+.home-page .banner,
+.home-page section,
+.home-page footer{
+
+position:relative;
+
+z-index:1;
+
+}
+
+
+/* lớp tối giúp nhìn chữ rõ hơn */
+
+.home-page::before{
+
+content:"";
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,0.35);
+
+z-index:-5;
+
+}
